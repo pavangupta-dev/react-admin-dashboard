@@ -1,12 +1,54 @@
-# React + Vite
+# React Admin Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React Admin Dashboard application featuring authentication, protected routes, API integration, pagination, responsive sidebar navigation, dynamic routing, and clean UI design.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* Login Authentication
+* Protected Routes
+* Responsive Sidebar Navigation
+* Dynamic Navbar Titles
+* Products API Integration
+* Product Pagination
+* Dashboard Overview Cards
+* Users & Orders Pages
+* Logout Functionality
+* Clean UI Design
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* React Router DOM
+* JavaScript
+* CSS Inline Styling
+* DummyJSON API
+
+## Live Demo
+
+Coming Soon
+
+## GitHub Repository
+
+GitHub repository for project source code.
+
+## Installation
+
+```bash
+npm install
+npm run dev
+```
+
+## Project Structure
+
+```text
+src/
+ ├── components/
+ ├── layouts/
+ ├── pages/
+ ├── routes/
+ ├── services/
+```
+
+## Author
+
+Pavan Gupta
